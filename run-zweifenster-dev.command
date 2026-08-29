@@ -53,7 +53,6 @@ nohdboot
 fdc
 sound
 lowercase
-scale=2
 foreground=0x4dffa0
 background=0x061109
 EOF
