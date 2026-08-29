@@ -29,19 +29,62 @@
       }
     },
     {
+      // Cross-compiles with HI-TECH C 3.09 under zxcc. Builds OUT OF TREE
+      // into build/ for three reasons:
+      //
+      //  1. HI-TECH C reads its config from an "environ" file in the
+      //     working directory. utilities-src/C/environ is the original
+      //     machine's config (HITECH=9:C:, TEMP=M: -- user area 9 on
+      //     drive C:); under zxcc those don't exist, so compiling in
+      //     that directory fails with "Can't execute 9:C:$EXEC". That
+      //     file is a historical record and is deliberately left as-is.
+      //  2. HI-TECH C drops a $$EXEC.$$$ temp file into the working
+      //     directory, which would litter the tracked source tree.
+      //  3. Keeps generated .com files out of the source directories.
+      //
+      // zxc exits 0 even on a failed compile (CP/M has no exit-code
+      // convention for zxcc to propagate), so success is determined from
+      // the output instead -- and it must be "test -s", not "test -f":
+      // on undefined symbols the linker still writes a 0-byte .com.
+      // env is set explicitly because VS Code runs tasks in a
+      // non-interactive shell that does not source ~/.zshrc.
       "label": "Build with Hitech C",
       "type": "shell",
-      "command": "zxc",
-      "args": [
-        "${file}",
-        "-lf"
-      ],
+      "command": "mkdir -p '${workspaceFolder}/build' && cd '${workspaceFolder}/build' && rm -f '${fileBasenameNoExtension}.com' && zxc '${file}' -lf && test -s '${fileBasenameNoExtension}.com'",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "${env:HOME}/bin:${env:PATH}",
+          "CPMDIR80": "${env:HOME}/lib/cpm"
+        }
+      },
       "group": "build",
       "presentation": {
-        "isDefault": true,
         "reveal": "always",
         "panel": "new"
-      }
+      },
+      "problemMatcher": []
+    },
+    {
+      // As above, plus HOLTE.LIB for the HRG graphics routines
+      // (openpl/line/circle/...). Note the library must be installed as
+      // LIBHOLTE.LIB: HI-TECH's -l flag prepends "LIB".
+      "label": "Build with Hitech C (HRG graphics, -lholte)",
+      "type": "shell",
+      "command": "mkdir -p '${workspaceFolder}/build' && cd '${workspaceFolder}/build' && rm -f '${fileBasenameNoExtension}.com' && zxc '${file}' -lf -lholte && test -s '${fileBasenameNoExtension}.com'",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "${env:HOME}/bin:${env:PATH}",
+          "CPMDIR80": "${env:HOME}/lib/cpm"
+        }
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
     },
     {
       "label": "Build with Pasmo",

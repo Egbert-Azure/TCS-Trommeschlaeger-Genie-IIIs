@@ -1,0 +1,19 @@
+# HI-TECH C / zxc cross-compiler output (see .vscode/tasks.json)
+build/
+
+# Hard-disk working images: large, and mutated in place while running under
+# the emulator, so not canonical source material. The .dmk floppies in DMK/
+# stay tracked; these do not.
+HDV/
+
+# HI-TECH C temp file, if a build ever runs inside the source tree
+$$exec.$$$
+
+# macOS
+.DS_Store
+
+# Machine-local symlink to the emulator binary and the session config it
+# writes; recreate with:  ln -s /path/to/sdltrs-MultiHDC/build/sdl2trs sdl2trs
+/sdl2trs
+/run-holte-omti.t8c
+/run-holte-f1f2.t8c
