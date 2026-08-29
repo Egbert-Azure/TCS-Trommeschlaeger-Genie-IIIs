@@ -59,8 +59,8 @@ fdc
 sound
 lowercase
 scale=2
-foreground=0xff00
-background=0x0
+foreground=0x4dffa0
+background=0x061109
 EOF
 
 echo "Holte CP/M 3.0 -- Sopp HD-boot EPROM, OMTI controller"
@@ -71,4 +71,4 @@ echo "Boots straight off the hard disk: GENIE IIIs banner, CP/M V3.0 loader,"
 echo "RESBIOS3/BNKBIOS3/RESBDOS3/BNKBDOS3, 60K TPA, then C>."
 echo
 
-exec "$BIN" -config "$CFG"
+exec "$BIN" "$CFG"
