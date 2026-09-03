@@ -77,3 +77,7 @@ WINDOW.OBJ
     U _puts         U _system       D _window       U adiv
     U amod          U brelop        U cret          U indir
     U ncsv          U shal          U shar          U wrelop
+
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../LICENSE).

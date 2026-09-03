@@ -98,3 +98,7 @@ themselves:
   would have been *read* by drive P:, only what happened to the text
   afterward. Worth keeping in mind if the actual `IBMPC` drive code ever
   turns up: this utility may have been what it fed into.
+
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../LICENSE).

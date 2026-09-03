@@ -1,2 +1,5 @@
+; Volker Dose, Egbert Schröer — 1992
+; Part of the OMTI hard-disk branch built for Egbert Schröer's Genie IIIs.
+; See ../../LICENSE and README.md in this directory.
 link bnkbios3[b,nr]=bnkbios,scb,boot,chario,move,drvtbl1,diskio1,hd2
 gencpm auto

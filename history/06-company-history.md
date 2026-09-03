@@ -95,3 +95,7 @@ the hard disk (like the RTC) was an optional add-on TCS sold separately.
 See `01-format-only-winchester-support/README.md` for that correction, and
 `07-this-machine.md` for the specific machine — Egbert Schröer's own — that
 had one fitted.
+
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../LICENSE).

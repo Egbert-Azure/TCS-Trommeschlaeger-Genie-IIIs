@@ -1,3 +1,6 @@
+; Volker Dose, Egbert Schröer — 1992
+; Part of the OMTI hard-disk branch built for Egbert Schröer's Genie IIIs.
+; See ../../LICENSE and README.md in this directory.
 ;	Macro Definitions for CP/M3 BIOS Data Structures.
 
 	; dtbl	<dph0,dph1,...>		- drive table

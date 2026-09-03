@@ -5,3 +5,6 @@ This is a code written in Z80 assembly language. It appears to be a language-dep
 `I N I T W G  *  C P M S Y S 5 b ( ENGLISH  V E R S I O N )`
 
 The code contains a number of global labels and definitions for various ASCII control codes and prompts, as well as error messages and options for canceling or proceeding with the initialization process. There are also definitions for different types of disk drives, such as Winchester and floppy drives.
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../LICENSE).
