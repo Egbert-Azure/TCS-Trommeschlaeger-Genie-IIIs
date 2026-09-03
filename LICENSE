@@ -1,21 +1,49 @@
-MIT License
+This repository is an archive. Different material in it is under
+different terms.
 
-Copyright (c) 2023 Egbert-Azure
+1. Thomas Holte's CP/M 3.0 sources
+   (src/, src-omti/, src-hitech-lib/, src-holte-hd/, and the snapshots
+   under history/)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright (c) 1982-1990 Thomas Holte.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Released by Thomas Holte in 1990, after Fritz Chwolka located him, on
+the single condition that he be named as author. That condition is met
+by the per-file headers, which must be retained in any copy or
+derivative. No further rights are granted here, because none were
+granted to us.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Hard-disk driver and toolchain work, 1987-1994
+
+Copyright (c) 1987-1994 Peter Petersen, H. Bernhardt, Fritz Chwolka,
+Volker Dose, Egbert H. Schroeer, as named in the per-file headers.
+Copyright (c) 1986 Arnulf Sopp (rom/g3s_hd-omti_bootrom_2764.bin).
+
+Same condition: named authors must be retained.
+
+3. articles/
+
+Copyright (c) 1992-1994 Volker Dose and Egbert H. Schroeer.
+Original articles written for Club 80. Licensed CC BY-NC-ND 4.0:
+share freely with attribution, do not sell, do not publish altered
+versions.
+
+4. This repository's own material
+
+Copyright (c) 2023-2026 Egbert H. Schroeer.
+Documentation, organisation, transcription notes, and the history/
+analysis written for this archive: CC BY 4.0.
+
+5. history/00-jens-guenther-holte-cpm-fork/
+
+Vendored from a third-party fork; carries its own CC BY-NC-SA 4.0
+licence at upstream/LICENSE. Nothing here overrides it. That licence is
+the fork's, not a statement of Thomas Holte's terms.
+
+6. rom/, and bnkbdos3.spr / resbdos3.spr
+
+Third-party firmware and binaries preserved for research. Includes
+TRS-80 Level II BASIC (Microsoft / Tandy), TCS Trommeschlaeger system
+ROMs, and CP/M 3 BDOS modules (Copyright (c) 1982 Digital Research).
+No licence is granted or implied; these are not ours to license.
+Rights holders wishing removal may open an issue.

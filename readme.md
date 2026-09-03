@@ -93,11 +93,18 @@ graphics library documented there.
 
 ## License
 
-This repo's own material (documentation, tooling, organization) is
-[MIT-licensed](LICENSE). The vendored Holte CP/M sources themselves carry
-their own original terms — see `history/00-jens-guenther-holte-cpm-fork/README.md`
-for the license Thomas Holte released them under.
+This is an archive of other people's work as well as our own, so the
+terms differ by directory — see [LICENSE](LICENSE) for the breakdown.
 
-Contributions and corrections are welcome — especially if you can identify
-any of the still-open questions in `history/README.md`'s "What's not here
-yet" section, or have more disks from this era.
+Thomas Holte released his CP/M 3.0 sources to us in 1990, after Fritz
+Chwolka tracked him down, on one condition: that he be named as author.
+The per-file headers do that, and they must stay. The Club 80 hard-disk
+work (Petersen, Bernhardt, Chwolka, Dose, Schröer) and Arnulf Sopp's
+boot EPROM are on the same footing. The articles in `articles/` are our
+own, CC BY-NC-ND 4.0. Documentation written for this archive is CC BY
+4.0. `rom/` holds third-party firmware preserved for research; none of
+it is mine to license.
+
+Contributions and corrections are welcome — especially if you can
+identify any of the still-open questions in `history/README.md`'s
+"What's not here yet" section, or have more disks from this era.
