@@ -1,31 +1,33 @@
+; Egbert SchrÃ¶er
+; Genie IIIs under CP/M 3.0. See the repository-root LICENSE.
 ;
-;	Knippsô deî HRÇ Bildschirí  Nr® ° deó Geniå IIIó an
-» 	
+;	Knippsï¿½ deï¿½ HRï¿½ Bildschirï¿½  Nrï¿½ ï¿½ deï¿½ Geniï¿½ IIIï¿½ an
+ï¿½ 	
 
 
 
-grafik	equ	25			;USERÆ BIOÓ Funktioî Grafië an/aus
-wboot	eqõ   0000h			;WBOOT+± isô deò Starô deò BIOS-Vector
+grafik	equ	25			;USERï¿½ BIOï¿½ Funktioï¿½ Grafiï¿½ an/aus
+wboot	eqï¿½   0000h			;WBOOT+ï¿½ isï¿½ deï¿½ Starï¿½ deï¿½ BIOS-Vector
 					;Tabelle
-userf	equ	30			;USERÆ isô deò 30.stå Vektoò dieser
+userf	equ	30			;USERï¿½ isï¿½ deï¿½ 30.stï¿½ Vektoï¿½ dieser
 					;Tabelle
         .z80
-  
+  ï¿½
 	org	100h
 start:
-graoff:	ld	a,1			;A<>°  =¾ Grafië auó !
-	ld	b,0			;Â enth{lô diå HRG-Seitennummer
-	ld	c,grafik		;Ã enth{lô diå USERÆ Nummer
-	call	system			;Rufô USERFunktioî auæ unä RET
-	ret				;zur}cë inó Betriebssystem
+graoff:	ld	a,1			;A<>ï¿½  =ï¿½ Grafiï¿½ auï¿½ !
+	ld	b,0			;ï¿½ enth{lï¿½ diï¿½ HRG-Seitennummer
+	ld	c,grafik		;ï¿½ enth{lï¿½ diï¿½ USERï¿½ Nummer
+	call	system			;Rufï¿½ USERFunktioï¿½ auï¿½ unï¿½ RET
+	ret				;zur}cï¿½ inï¿½ Betriebssystem
 		
-system:	push	bc			;zun{chsô BÃ sichern
-	ld	ix,(wboot+1)		;(IX© Starô deò BIOÓ Jumğ Table	
-	ld	bc,3*(userf-1)		;Offseô zuí JP USERF
-	add	ix,bc			;dazõ addieren	
-	pop	bc			;USERF-Nr® wiedeò zur}ck
-	jp	(ix)			;Sprunç nacè USERÆ unä zur}cë zum
-					;Aufrufeò voî SYSTEM
+system:	push	bc			;zun{chsï¿½ Bï¿½ sichern
+	ld	ix,(wboot+1)		;(IXï¿½ Starï¿½ deï¿½ BIOï¿½ Jumï¿½ Table	
+	ld	bc,3*(userf-1)		;Offseï¿½ zuï¿½ JP USERF
+	add	ix,bc			;dazï¿½ addieren	
+	pop	bc			;USERF-Nrï¿½ wiedeï¿½ zur}ck
+	jp	(ix)			;Sprunï¿½ nacï¿½ USERï¿½ unï¿½ zur}cï¿½ zum
+					;Aufrufeï¿½ voï¿½ SYSTEM
 	
 	end	start
 				 

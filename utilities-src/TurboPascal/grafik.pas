@@ -1,3 +1,5 @@
+{ Egbert Schröer }
+{ Genie IIIs under CP/M 3.0. See the repository-root LICENSE. }
 program grafik;
 
 type   biospb=record

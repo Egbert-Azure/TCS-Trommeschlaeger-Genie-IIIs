@@ -170,7 +170,7 @@ history.
 - utilities-src/TurboPascal/window.pas
 - utilities-src/TurboPascal/window.z80
 
-## Egbert Schröer (63 files)
+## Egbert Schröer (75 files)
 
 - articles/Grafik des Genie IIIs Teil 2.md
 - articles/Grafik des Genie IIIs Teil 3.md
@@ -199,6 +199,8 @@ history.
 - history/03-omti-schroeer-branch-1992/XCPM3.LIB
 - history/03-omti-schroeer-branch-1992/bootgen.sub
 - history/04-omti-st251-4partition-experiment/README.md
+- history/04-omti-st251-4partition-experiment/hdchar.mac
+- history/04-omti-st251-4partition-experiment/hddtbl.mac
 - history/07-this-machine.md
 - history/README.md
 - src-hitech-lib/README.md
@@ -208,11 +210,13 @@ history.
 - src-omti/hd2.mac
 - src/booter.mac
 - utilities-src/Basic/FREMEDIT.BAS
+- utilities-src/Basic/MASKGEN.BAS
 - utilities-src/Basic/STARANL.BAS
 - utilities-src/Basic/STARGAME.BAS
 - utilities-src/Basic/STARTREK.BAS
 - utilities-src/Basic/STARTREK.NEW
 - utilities-src/Basic/STARTREK.OLD
+- utilities-src/Basic/TEST.BAS
 - utilities-src/Basic/TESTSTAR.BAS
 - utilities-src/C/Zweifenster/build/m1.c
 - utilities-src/C/Zweifenster/build/m2.c
@@ -235,8 +239,16 @@ history.
 - utilities-src/C/pcxshow.md
 - utilities-src/DiskUtilities/foreign.z80
 - utilities-src/DiskUtilities/liesgdos.z80
+- utilities-src/TurboPascal/fenster.inc
+- utilities-src/TurboPascal/gracls.pas
+- utilities-src/TurboPascal/grafik.inc
+- utilities-src/TurboPascal/grafik.pas
+- utilities-src/TurboPascal/grafik.z80
+- utilities-src/TurboPascal/grafik1.pas
+- utilities-src/TurboPascal/graoff.z80
+- utilities-src/TurboPascal/graon.z80
 
-## Volker Dose (36 files)
+## Volker Dose (38 files)
 
 - articles/Grafik des Genie IIIs Teil 2.md
 - articles/Grafik des Genie IIIs Teil 3.md
@@ -265,6 +277,8 @@ history.
 - history/03-omti-schroeer-branch-1992/bootgen.sub
 - history/03-omti-schroeer-branch-1992/hdboot.mac
 - history/03-omti-schroeer-branch-1992/hdbooter.mac
+- history/04-omti-st251-4partition-experiment/hdchar.mac
+- history/04-omti-st251-4partition-experiment/hddtbl.mac
 - history/07-this-machine.md
 - src-hitech-lib/stdio.h
 - src-omti/List of sys components.md
@@ -413,8 +427,6 @@ history.
 - history/00-jens-guenther-holte-cpm-fork/upstream/cpmldr.rel
 - history/00-jens-guenther-holte-cpm-fork/upstream/gencpm.dat
 - history/00-jens-guenther-holte-cpm-fork/upstream/resbdos3.spr
-- history/04-omti-st251-4partition-experiment/hdchar.mac
-- history/04-omti-st251-4partition-experiment/hddtbl.mac
 - history/05-drive-p-alien-formats.md
 - history/06-company-history.md
 - src/bootgen.sub
@@ -430,8 +442,6 @@ history.
 - utilities-src/Basic/DRUCK.BAS
 - utilities-src/Basic/ENTERP.BAS
 - utilities-src/Basic/HEADER.BAS
-- utilities-src/Basic/MASKGEN.BAS
-- utilities-src/Basic/TEST.BAS
 - utilities-src/C/Zweifenster/build/m1.com
 - utilities-src/C/Zweifenster/build/m2.com
 - utilities-src/C/Zweifenster/build/m3.com
@@ -513,17 +523,9 @@ history.
 - utilities-src/TurboPascal/dir.pas
 - utilities-src/TurboPascal/eraeof.pas
 - utilities-src/TurboPascal/erax.pas
-- utilities-src/TurboPascal/fenster.inc
-- utilities-src/TurboPascal/gracls.pas
 - utilities-src/TurboPascal/grafik.COM
-- utilities-src/TurboPascal/grafik.inc
 - utilities-src/TurboPascal/grafik.md
-- utilities-src/TurboPascal/grafik.pas
-- utilities-src/TurboPascal/grafik.z80
-- utilities-src/TurboPascal/grafik1.pas
-- utilities-src/TurboPascal/graoff.z80
 - utilities-src/TurboPascal/graon.COM
-- utilities-src/TurboPascal/graon.z80
 - utilities-src/TurboPascal/gratest.pas
 - utilities-src/TurboPascal/hex.fun
 - utilities-src/TurboPascal/lesezeit.COM

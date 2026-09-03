@@ -1,3 +1,6 @@
+; Volker Dose, Egbert Schröer
+; Part of the OMTI hard-disk work for the Genie IIIs under CP/M 3.0.
+; See the repository-root LICENSE.
 
 hd_charact:			; drive characteristics
 				; 612 cylinders, 2 heads 

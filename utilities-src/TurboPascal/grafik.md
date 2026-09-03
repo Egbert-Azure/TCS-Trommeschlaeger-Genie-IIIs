@@ -46,3 +46,7 @@ yKoor, yStart, yEnd: INTEGER in the range 0-449
 ```
 
 Attention: There is no check for whether the passed parameters lie within the specified range. The computer may crash with some procedures if the parameters are outside the valid range.
+
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../../LICENSE).

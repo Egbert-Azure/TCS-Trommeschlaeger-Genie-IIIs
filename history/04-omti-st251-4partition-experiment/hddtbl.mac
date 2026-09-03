@@ -1,3 +1,6 @@
+; Volker Dose, Egbert Schröer
+; Part of the OMTI hard-disk work for the Genie IIIs under CP/M 3.0.
+; See the repository-root LICENSE.
 	title	'Harddisk DPHs and DPBs for CP/M-3 BIOS'
 
 

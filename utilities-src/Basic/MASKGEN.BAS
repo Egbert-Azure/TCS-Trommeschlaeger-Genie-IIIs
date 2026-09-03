@@ -1,3 +1,5 @@
+REM Egbert Schröer
+REM Genie IIIs under CP/M 3.0. See the repository-root LICENSE.
 4000 'Fragenmaske
 4010 CLS
 4020 PRINT @66,"Fragennummer    : ..."

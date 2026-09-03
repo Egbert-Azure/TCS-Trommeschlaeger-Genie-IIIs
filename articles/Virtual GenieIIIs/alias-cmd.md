@@ -143,3 +143,7 @@ PRCP=RCP  p $ar
 PSHL=PSHELL=SHL=SHELL p $as $+s007f
 PXFCB=XFCB=PFCB=FCB p $ax $+x0023
 ```
+
+---
+
+Copyright (c) 2023-2026 Egbert H. Schroeer. CC BY 4.0; see [LICENSE](../../LICENSE).
