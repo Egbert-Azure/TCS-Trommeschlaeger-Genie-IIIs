@@ -3,7 +3,9 @@
 Upstream: <https://gitlab.com/jengun/holte-cpm> (vendored into `upstream/`
 as a full snapshot, `.git` history excluded; single commit at time of
 pulling: "Change RAM disk size to 726 KB"). License: CC BY-NC-SA 4.0,
-matching this repo's own non-commercial/historical purpose.
+~~matching this repo's own non-commercial/historical purpose~~
+chosen by Jens for his fork. It is not a statement of Thomas Holte's
+terms; see item 5 of the top-level [LICENSE](../../LICENSE).
 
 One cleanup was applied on top of the vendored snapshot: every text source
 file there originally ended in a CP/M-style trailing Ctrl-Z (0x1A) EOF
@@ -147,3 +149,11 @@ user manual (ASCII/WordStar); not yet reviewed in depth.
 `upstream/bnkbdos3.spr`, `resbdos3.spr`, `ccp.com`, and `cpmldr.rel` are
 prebuilt binary artifacts (the actual assembled/linked BDOS and CCP) —
 useful as a known-good reference build, not reviewed byte-level here.
+
+## Corrections
+
+**2026-12-11.** The licence line said CC BY-NC-SA matched this repo's
+own non-commercial purpose. It doesn't. CC BY-NC-SA is the licence
+Jens chose for his fork. It says nothing about Thomas Holte's terms,
+and this repo's own documentation is CC BY 4.0, which allows
+commercial use.
